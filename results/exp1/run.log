@@ -1,0 +1,364 @@
+2026-11-25 12:03:14,845 | INFO    | === stage: download ===
+2026-11-25 12:03:14,849 | INFO    | 40 recordings in range, 40 already present, 0 to download
+2026-11-25 12:03:14,855 | INFO    | === stage: verify ===
+2026-11-25 12:03:14,856 | WARNING | recording numbers [28, 35] in range 21-42 are not part of the dataset
+2026-11-25 12:03:14,856 | INFO    | verified 40 recordings, 7 annotated seizures
+2026-11-25 12:03:14,856 | INFO    | train recordings 17 seizures 4
+2026-11-25 12:03:14,856 | INFO    | val   recordings 3 seizures 1
+2026-11-25 12:03:14,856 | INFO    | test  recordings 20 seizures 2
+2026-11-25 12:03:14,857 | INFO    | === stage: preprocess ===
+2026-11-25 12:03:20,853 | INFO    | cached 40 recordings to cache/chb01/5139bc80ad
+2026-11-25 12:03:20,854 | INFO    | === stage: sanity ===
+2026-11-25 12:03:20,902 | INFO    | train {'recordings': 17, 'seizures': 4, 'windows': 30549, 'ictal_windows': 82, 'ictal_pct': 0.268, 'hours': 16.97}
+2026-11-25 12:03:20,913 | INFO    | val   {'recordings': 3, 'seizures': 1, 'windows': 4922, 'ictal_windows': 46, 'ictal_pct': 0.935, 'hours': 2.73}
+2026-11-25 12:03:20,942 | INFO    | test  {'recordings': 20, 'seizures': 2, 'windows': 33802, 'ictal_windows': 98, 'ictal_pct': 0.29, 'hours': 18.78}
+2026-11-25 12:03:21,081 | INFO    | delta event density: {'small_ictal_events_per_sample_per_channel': 0.3162, 'small_interictal_events_per_sample_per_channel': 0.124, 'large_ictal_events_per_sample_per_channel': 0.3162, 'large_interictal_events_per_sample_per_channel': 0.124}
+2026-11-25 12:03:21,082 | INFO    | sanity checks passed
+2026-11-25 12:03:21,082 | INFO    | done
+2026-11-25 12:03:39,286 | INFO    | === stage: train_snn_small ===
+2026-11-25 12:03:39,286 | INFO    | === stage: train_snn_large ===
+2026-11-25 12:03:39,288 | INFO    | === stage: train_cnn ===
+2026-11-25 12:03:39,295 | INFO    | [large] train windows 30549 (ictal 82) | val windows 4922 (ictal 46) | params 21506 | device cpu
+2026-11-25 12:03:39,301 | INFO    | [small] train windows 30549 (ictal 82) | val windows 4922 (ictal 46) | params 1250 | device cpu
+2026-11-25 12:03:39,311 | INFO    | [cnn] train windows 30549 (ictal 82) | val windows 4922 (ictal 46) | params 18786 | device mps
+2026-11-25 12:03:45,041 | INFO    | [cnn] ep 01 | loss 0.4429 acc 0.757 | val loss 0.5730 auroc 0.9999 sens 1.0000 spec 0.8265 | 5s
+2026-11-25 12:03:45,313 | INFO    | [small] ep 01 | loss 0.4477 acc 0.910 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:03:46,280 | INFO    | [cnn] ep 02 | loss 0.1883 acc 0.969 | val loss 0.1674 auroc 0.9997 sens 0.9783 spec 0.9982 | 1s
+2026-11-25 12:03:47,471 | INFO    | [cnn] ep 03 | loss 0.1041 acc 0.991 | val loss 0.0666 auroc 0.9996 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:03:48,566 | INFO    | [cnn] ep 04 | loss 0.0874 acc 0.988 | val loss 0.0187 auroc 0.9994 sens 0.9130 spec 1.0000 | 1s
+2026-11-25 12:03:49,068 | INFO    | [large] ep 01 | loss 0.6817 acc 0.861 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:03:49,657 | INFO    | [cnn] ep 05 | loss 0.0723 acc 0.989 | val loss 0.0722 auroc 0.9996 sens 0.9783 spec 0.9990 | 1s
+2026-11-25 12:03:50,445 | INFO    | [cnn] ep 06 | loss 0.0636 acc 0.990 | val loss 0.0139 auroc 0.9996 sens 0.9348 spec 1.0000 | 1s
+2026-11-25 12:03:51,554 | INFO    | [cnn] ep 07 | loss 0.0571 acc 0.990 | val loss 0.0240 auroc 0.9997 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:03:52,636 | INFO    | [cnn] ep 08 | loss 0.0380 acc 0.996 | val loss 0.0099 auroc 0.9996 sens 0.9348 spec 1.0000 | 1s
+2026-11-25 12:03:53,721 | INFO    | [cnn] ep 09 | loss 0.0323 acc 0.996 | val loss 0.0123 auroc 0.9997 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:03:54,762 | INFO    | [cnn] ep 10 | loss 0.0340 acc 0.991 | val loss 0.0097 auroc 0.9996 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:03:55,803 | INFO    | [cnn] ep 11 | loss 0.0310 acc 0.992 | val loss 0.0103 auroc 0.9997 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:03:55,810 | INFO    | [cnn] early stop at epoch 11 (best epoch 1, auroc=0.9999)
+2026-11-25 12:03:55,810 | INFO    | [cnn] best checkpoint: epoch 1, val auroc=0.9999
+2026-11-25 12:03:55,816 | INFO    | done
+2026-11-25 12:03:59,253 | INFO    | [small] ep 02 | loss 0.2520 acc 0.958 | val loss 0.0929 auroc 0.9979 sens 0.8261 spec 0.9975 | 14s
+2026-11-25 12:04:04,380 | INFO    | [small] ep 03 | loss 0.1254 acc 0.982 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:04:14,698 | INFO    | [large] ep 02 | loss 0.2085 acc 0.921 | val loss 0.0151 auroc 0.9982 sens 0.8478 spec 0.9977 | 26s
+2026-11-25 12:04:18,325 | INFO    | [small] ep 04 | loss 0.0817 acc 0.983 | val loss 0.0292 auroc 0.9952 sens 0.5000 spec 0.9998 | 14s
+2026-11-25 12:04:23,459 | INFO    | [small] ep 05 | loss 0.0784 acc 0.986 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:04:23,703 | INFO    | [large] ep 03 | loss 0.0806 acc 0.980 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:04:36,716 | INFO    | [small] ep 06 | loss 0.0560 acc 0.989 | val loss 0.0253 auroc 0.9962 sens 0.5870 spec 0.9982 | 13s
+2026-11-25 12:04:41,437 | INFO    | [small] ep 07 | loss 0.0533 acc 0.989 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:04:46,103 | INFO    | === stage: train_snn_small ===
+2026-11-25 12:04:46,103 | INFO    | === stage: train_snn_large ===
+2026-11-25 12:04:46,103 | INFO    | === stage: train_cnn ===
+2026-11-25 12:04:46,114 | INFO    | [small] train windows 30549 (ictal 82) | val windows 4922 (ictal 46) | params 1250 | device cpu
+2026-11-25 12:04:46,114 | INFO    | [large] train windows 30549 (ictal 82) | val windows 4922 (ictal 46) | params 21506 | device cpu
+2026-11-25 12:04:46,146 | INFO    | [cnn] train windows 30549 (ictal 82) | val windows 4922 (ictal 46) | params 18786 | device mps
+2026-11-25 12:04:49,560 | INFO    | [cnn] ep 01 | loss 0.4429 acc 0.757 | val loss 0.5730 auroc 0.9999 sens 1.0000 spec 0.8265 | 3s
+2026-11-25 12:04:50,739 | INFO    | [cnn] ep 02 | loss 0.1883 acc 0.969 | val loss 0.1674 auroc 0.9997 sens 0.9783 spec 0.9982 | 1s
+2026-11-25 12:04:51,938 | INFO    | [cnn] ep 03 | loss 0.1041 acc 0.991 | val loss 0.0666 auroc 0.9996 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:04:52,958 | INFO    | [cnn] ep 04 | loss 0.0874 acc 0.988 | val loss 0.0187 auroc 0.9994 sens 0.9130 spec 1.0000 | 1s
+2026-11-25 12:04:52,964 | INFO    | [small] ep 01 | loss 0.4477 acc 0.910 | val loss   -    auroc   -    sens   -    spec   -    | 6s
+2026-11-25 12:04:53,977 | INFO    | [cnn] ep 05 | loss 0.0723 acc 0.989 | val loss 0.0722 auroc 0.9996 sens 0.9783 spec 0.9990 | 1s
+2026-11-25 12:04:55,037 | INFO    | [cnn] ep 06 | loss 0.0636 acc 0.990 | val loss 0.0139 auroc 0.9996 sens 0.9348 spec 1.0000 | 1s
+2026-11-25 12:04:56,043 | INFO    | [cnn] ep 07 | loss 0.0571 acc 0.990 | val loss 0.0240 auroc 0.9997 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:04:56,951 | INFO    | [large] ep 01 | loss 0.6817 acc 0.861 | val loss   -    auroc   -    sens   -    spec   -    | 10s
+2026-11-25 12:04:57,048 | INFO    | [cnn] ep 08 | loss 0.0380 acc 0.996 | val loss 0.0099 auroc 0.9996 sens 0.9348 spec 1.0000 | 1s
+2026-11-25 12:04:58,085 | INFO    | [cnn] ep 09 | loss 0.0323 acc 0.996 | val loss 0.0123 auroc 0.9997 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:04:59,092 | INFO    | [cnn] ep 10 | loss 0.0340 acc 0.991 | val loss 0.0097 auroc 0.9996 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:00,120 | INFO    | [cnn] ep 11 | loss 0.0310 acc 0.992 | val loss 0.0103 auroc 0.9997 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:05:01,195 | INFO    | [cnn] ep 12 | loss 0.0374 acc 0.993 | val loss 0.0190 auroc 0.9998 sens 0.9783 spec 0.9996 | 1s
+2026-11-25 12:05:02,167 | INFO    | [cnn] ep 13 | loss 0.0290 acc 0.994 | val loss 0.0117 auroc 0.9998 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:05:03,260 | INFO    | [cnn] ep 14 | loss 0.0345 acc 0.994 | val loss 0.0123 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:04,412 | INFO    | [cnn] ep 15 | loss 0.0249 acc 0.996 | val loss 0.0049 auroc 0.9999 sens 0.9348 spec 1.0000 | 1s
+2026-11-25 12:05:05,554 | INFO    | [cnn] ep 16 | loss 0.0274 acc 0.994 | val loss 0.0074 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:06,754 | INFO    | [cnn] ep 17 | loss 0.0198 acc 0.996 | val loss 0.0078 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:07,825 | INFO    | [cnn] ep 18 | loss 0.0255 acc 0.994 | val loss 0.0071 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:08,139 | INFO    | [small] ep 02 | loss 0.2520 acc 0.958 | val loss 0.0929 auroc 0.9979 sens 0.8261 spec 0.9975 | 15s
+2026-11-25 12:05:09,005 | INFO    | [cnn] ep 19 | loss 0.0286 acc 0.993 | val loss 0.0060 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:10,149 | INFO    | [cnn] ep 20 | loss 0.0294 acc 0.993 | val loss 0.0059 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:11,173 | INFO    | [cnn] ep 21 | loss 0.0250 acc 0.992 | val loss 0.0101 auroc 1.0000 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:05:12,413 | INFO    | [cnn] ep 22 | loss 0.0257 acc 0.996 | val loss 0.0047 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:13,572 | INFO    | [cnn] ep 23 | loss 0.0277 acc 0.994 | val loss 0.0063 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:14,816 | INFO    | [cnn] ep 24 | loss 0.0264 acc 0.992 | val loss 0.0053 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:16,130 | INFO    | [cnn] ep 25 | loss 0.0173 acc 0.996 | val loss 0.0054 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:16,791 | INFO    | [small] ep 03 | loss 0.1254 acc 0.982 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:05:17,325 | INFO    | [cnn] ep 26 | loss 0.0214 acc 0.994 | val loss 0.0062 auroc 0.9999 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:05:18,306 | INFO    | [cnn] ep 27 | loss 0.0159 acc 0.996 | val loss 0.0057 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:19,622 | INFO    | [cnn] ep 28 | loss 0.0116 acc 0.997 | val loss 0.0046 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:20,859 | INFO    | [cnn] ep 29 | loss 0.0129 acc 0.998 | val loss 0.0040 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:22,097 | INFO    | [cnn] ep 30 | loss 0.0176 acc 0.996 | val loss 0.0060 auroc 0.9999 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:23,217 | INFO    | [cnn] ep 31 | loss 0.0158 acc 0.997 | val loss 0.0063 auroc 1.0000 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:05:24,247 | INFO    | [cnn] ep 32 | loss 0.0187 acc 0.997 | val loss 0.0052 auroc 1.0000 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:05:25,249 | INFO    | [cnn] ep 33 | loss 0.0111 acc 0.999 | val loss 0.0051 auroc 1.0000 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:05:26,585 | INFO    | [cnn] ep 34 | loss 0.0138 acc 0.997 | val loss 0.0050 auroc 1.0000 sens 0.9783 spec 1.0000 | 1s
+2026-11-25 12:05:27,887 | INFO    | [cnn] ep 35 | loss 0.0093 acc 0.999 | val loss 0.0045 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:29,036 | INFO    | [cnn] ep 36 | loss 0.0214 acc 0.993 | val loss 0.0044 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:30,139 | INFO    | [cnn] ep 37 | loss 0.0136 acc 0.997 | val loss 0.0045 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:31,228 | INFO    | [cnn] ep 38 | loss 0.0212 acc 0.993 | val loss 0.0046 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:32,109 | INFO    | [large] ep 02 | loss 0.2085 acc 0.921 | val loss 0.0151 auroc 0.9982 sens 0.8478 spec 0.9977 | 35s
+2026-11-25 12:05:32,318 | INFO    | [cnn] ep 39 | loss 0.0192 acc 0.996 | val loss 0.0038 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:33,367 | INFO    | [cnn] ep 40 | loss 0.0199 acc 0.997 | val loss 0.0043 auroc 1.0000 sens 0.9565 spec 1.0000 | 1s
+2026-11-25 12:05:33,375 | INFO    | [cnn] best checkpoint: epoch 39, val loss=-0.0038
+2026-11-25 12:05:33,383 | INFO    | done
+2026-11-25 12:05:36,326 | INFO    | [small] ep 04 | loss 0.0817 acc 0.983 | val loss 0.0292 auroc 0.9952 sens 0.5000 spec 0.9998 | 20s
+2026-11-25 12:05:41,122 | INFO    | [large] ep 03 | loss 0.0806 acc 0.980 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:05:41,273 | INFO    | [small] ep 05 | loss 0.0784 acc 0.986 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:05:55,215 | INFO    | [small] ep 06 | loss 0.0560 acc 0.989 | val loss 0.0253 auroc 0.9962 sens 0.5870 spec 0.9982 | 14s
+2026-11-25 12:06:00,038 | INFO    | [small] ep 07 | loss 0.0533 acc 0.989 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:06:05,560 | INFO    | [large] ep 04 | loss 0.0433 acc 0.991 | val loss 0.0258 auroc 0.9946 sens 0.4783 spec 1.0000 | 24s
+2026-11-25 12:06:13,503 | INFO    | [small] ep 08 | loss 0.0461 acc 0.990 | val loss 0.0217 auroc 0.9958 sens 0.5870 spec 0.9986 | 13s
+2026-11-25 12:06:14,308 | INFO    | [large] ep 05 | loss 0.1181 acc 0.970 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:06:18,357 | INFO    | [small] ep 09 | loss 0.0341 acc 0.990 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:06:32,235 | INFO    | [small] ep 10 | loss 0.0394 acc 0.989 | val loss 0.0197 auroc 0.9958 sens 0.6087 spec 0.9982 | 14s
+2026-11-25 12:06:37,068 | INFO    | [small] ep 11 | loss 0.0305 acc 0.993 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:06:38,718 | INFO    | [large] ep 06 | loss 0.0386 acc 0.988 | val loss 0.0109 auroc 0.9972 sens 0.8043 spec 0.9982 | 24s
+2026-11-25 12:06:47,296 | INFO    | [large] ep 07 | loss 0.0367 acc 0.990 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:06:50,360 | INFO    | [small] ep 12 | loss 0.0407 acc 0.993 | val loss 0.0261 auroc 0.9963 sens 0.8043 spec 0.9961 | 13s
+2026-11-25 12:06:55,165 | INFO    | [small] ep 13 | loss 0.0465 acc 0.989 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:07:08,673 | INFO    | [small] ep 14 | loss 0.0353 acc 0.993 | val loss 0.0202 auroc 0.9949 sens 0.6304 spec 0.9971 | 14s
+2026-11-25 12:07:11,360 | INFO    | [large] ep 08 | loss 0.0260 acc 0.991 | val loss 0.0148 auroc 0.9959 sens 0.5435 spec 0.9998 | 24s
+2026-11-25 12:07:13,501 | INFO    | [small] ep 15 | loss 0.0294 acc 0.993 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:07:20,214 | INFO    | [large] ep 09 | loss 0.0210 acc 0.994 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:07:27,043 | INFO    | [small] ep 16 | loss 0.0310 acc 0.997 | val loss 0.0196 auroc 0.9946 sens 0.6304 spec 0.9973 | 14s
+2026-11-25 12:07:31,852 | INFO    | [small] ep 17 | loss 0.0251 acc 0.998 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:07:44,104 | INFO    | [large] ep 10 | loss 0.0221 acc 0.994 | val loss 0.0143 auroc 0.9964 sens 0.5652 spec 0.9996 | 24s
+2026-11-25 12:07:45,165 | INFO    | [small] ep 18 | loss 0.0314 acc 0.993 | val loss 0.0185 auroc 0.9943 sens 0.6304 spec 0.9975 | 13s
+2026-11-25 12:07:49,978 | INFO    | [small] ep 19 | loss 0.0379 acc 0.991 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:07:52,775 | INFO    | [large] ep 11 | loss 0.0177 acc 0.994 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:08:03,276 | INFO    | [small] ep 20 | loss 0.0226 acc 0.996 | val loss 0.0177 auroc 0.9938 sens 0.5652 spec 0.9984 | 13s
+2026-11-25 12:08:08,266 | INFO    | [small] ep 21 | loss 0.0487 acc 0.986 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:08:19,430 | INFO    | [large] ep 12 | loss 0.0316 acc 0.996 | val loss 0.0222 auroc 0.9978 sens 0.9565 spec 0.9945 | 27s
+2026-11-25 12:08:24,807 | INFO    | [small] ep 22 | loss 0.0394 acc 0.991 | val loss 0.0178 auroc 0.9936 sens 0.5435 spec 0.9986 | 17s
+2026-11-25 12:08:28,582 | INFO    | [large] ep 13 | loss 0.0374 acc 0.991 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:08:29,881 | INFO    | [small] ep 23 | loss 0.0402 acc 0.990 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:08:43,731 | INFO    | [small] ep 24 | loss 0.0304 acc 0.992 | val loss 0.0182 auroc 0.9938 sens 0.5870 spec 0.9982 | 14s
+2026-11-25 12:08:48,587 | INFO    | [small] ep 25 | loss 0.0305 acc 0.991 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:08:53,227 | INFO    | [large] ep 14 | loss 0.0316 acc 0.992 | val loss 0.0129 auroc 0.9964 sens 0.6304 spec 0.9984 | 25s
+2026-11-25 12:09:02,394 | INFO    | [large] ep 15 | loss 0.0197 acc 0.997 | val loss   -    auroc   -    sens   -    spec   -    | 9s
+2026-11-25 12:09:02,762 | INFO    | [small] ep 26 | loss 0.0379 acc 0.992 | val loss 0.0180 auroc 0.9936 sens 0.5652 spec 0.9984 | 14s
+2026-11-25 12:09:08,447 | INFO    | [small] ep 27 | loss 0.0213 acc 0.998 | val loss   -    auroc   -    sens   -    spec   -    | 6s
+2026-11-25 12:09:21,902 | INFO    | [small] ep 28 | loss 0.0208 acc 0.996 | val loss 0.0179 auroc 0.9936 sens 0.5652 spec 0.9984 | 13s
+2026-11-25 12:09:26,698 | INFO    | [small] ep 29 | loss 0.0190 acc 0.996 | val loss   -    auroc   -    sens   -    spec   -    | 5s
+2026-11-25 12:09:27,135 | INFO    | [large] ep 16 | loss 0.0229 acc 0.997 | val loss 0.0132 auroc 0.9964 sens 0.6957 spec 0.9977 | 25s
+2026-11-25 12:09:27,136 | INFO    | [large] early stop at epoch 16 (best epoch 6, loss=-0.0109)
+2026-11-25 12:09:27,136 | INFO    | [large] best checkpoint: epoch 6, val loss=-0.0109
+2026-11-25 12:09:27,156 | INFO    | done
+2026-11-25 12:09:38,863 | INFO    | [small] ep 30 | loss 0.0183 acc 0.997 | val loss 0.0179 auroc 0.9934 sens 0.5435 spec 0.9986 | 12s
+2026-11-25 12:09:38,863 | INFO    | [small] early stop at epoch 30 (best epoch 20, loss=-0.0177)
+2026-11-25 12:09:38,863 | INFO    | [small] best checkpoint: epoch 20, val loss=-0.0177
+2026-11-25 12:09:38,874 | INFO    | done
+2026-11-25 12:09:54,363 | INFO    | === stage: score ===
+2026-11-25 12:09:55,413 | INFO    | [val] CNN scored 4922 windows in 1s
+2026-11-25 12:10:56,240 | INFO    | [val] SNN-small streamed 3 recordings in 61s
+2026-11-25 12:10:56,248 | INFO    | [val] SNN-small costs {'steps': 2524672, 'seconds': 9862.0, 'sop_total': 152851216.0, 'input_event_density': 0.048764684415770976, 'hidden_rates': [0.06821999698877335], 'output_rates': [0.4343094825744629, 0.12659664452075958], 'input_events_total': 4432134.0}
+2026-11-25 12:12:31,594 | INFO    | [val] SNN-large streamed 3 recordings in 95s
+2026-11-25 12:12:31,604 | INFO    | [val] SNN-large costs {'steps': 2524672, 'seconds': 9862.0, 'sop_total': 2153342720.0, 'input_event_density': 0.048764684415770976, 'hidden_rates': [0.03746677562594414, 0.056079983711242676], 'output_rates': [0.4089560806751251, 0.0423104465007782], 'input_events_total': 4432134.0}
+2026-11-25 12:12:37,077 | INFO    | [test] CNN scored 33802 windows in 5s
+2026-11-25 12:13:46,441 | INFO    | [test] SNN-small streamed 20 recordings in 69s
+2026-11-25 12:13:46,488 | INFO    | [test] SNN-small costs {'steps': 17337344, 'seconds': 67724.0, 'sop_total': 1572185344.0, 'input_event_density': 0.07343259857001293, 'hidden_rates': [0.09511993825435638], 'output_rates': [0.44361361861228943, 0.2370581030845642], 'input_events_total': 45832544.0}
+2026-11-25 12:15:36,576 | INFO    | [test] SNN-large streamed 20 recordings in 110s
+2026-11-25 12:15:36,625 | INFO    | [test] SNN-large costs {'steps': 17337344, 'seconds': 67724.0, 'sop_total': 19926216704.0, 'input_event_density': 0.07343259857001293, 'hidden_rates': [0.04848017543554306, 0.06502669304609299], 'output_rates': [0.39464834332466125, 0.11122187972068787], 'input_events_total': 45832544.0}
+2026-11-25 12:15:36,902 | INFO    | stream-vs-window agreement SNN-small: {'n': 40, 'pearson_r': 0.9998709168290929, 'mean_abs_diff': 0.001972832398552968, 'decision_agreement_at_0.5': 0.975}
+2026-11-25 12:15:37,170 | INFO    | stream-vs-window agreement SNN-large: {'n': 40, 'pearson_r': 0.9999780596864819, 'mean_abs_diff': 0.0011092064842541994, 'decision_agreement_at_0.5': 1.0}
+2026-11-25 12:15:37,174 | INFO    | done
+2026-11-25 12:15:47,802 | INFO    | === stage: threshold ===
+2026-11-25 12:15:47,808 | INFO    | validation CNN-only event sensitivity 1.00 (1/1) -> required hybrid sensitivity 1.00
+2026-11-25 12:15:48,452 | INFO    | SNN-small frozen activation threshold 0.9998 -> 0.0% CNN calls (val hybrid event sens 1.00, FA/h 0.00)
+2026-11-25 12:15:49,081 | INFO    | SNN-large frozen activation threshold 1.0000 -> 0.0% CNN calls (val hybrid event sens 1.00, FA/h 0.00)
+2026-11-25 12:15:49,081 | INFO    | done
+2026-11-25 12:16:40,437 | INFO    | === stage: threshold ===
+2026-11-25 12:16:40,445 | INFO    | validation CNN-only event sensitivity 1.00 (1/1), window sensitivity 0.957, latency 6.0s -> required hybrid event sensitivity 1.00
+2026-11-25 12:16:41,392 | INFO    | SNN-small frozen activation threshold 0.0413 -> 3.03% CNN calls (val hybrid event sens 1.00, window sens 0.935, FA/h 0.00)
+2026-11-25 12:16:41,392 | INFO    | SNN-small literal event-only rule would give threshold 0.9998 -> 0.02% CNN calls (degenerate: 1 validation seizure)
+2026-11-25 12:16:42,473 | INFO    | SNN-large frozen activation threshold 0.1000 -> 1.48% CNN calls (val hybrid event sens 1.00, window sens 0.913, FA/h 0.00)
+2026-11-25 12:16:42,473 | INFO    | SNN-large literal event-only rule would give threshold 1.0000 -> 0.02% CNN calls (degenerate: 1 validation seizure)
+2026-11-25 12:16:42,473 | INFO    | done
+2026-11-25 12:16:48,933 | INFO    | === stage: evaluate ===
+2026-11-25 12:17:00,176 | INFO    | [val] cnn            event 1/1  FA/h 0.00  lat 6.0s  AUROC 1.000  CNN calls 4922 (100.0%)
+2026-11-25 12:17:00,177 | INFO    | [val] snn_small      event 1/1  FA/h 0.74  lat 6.0s  AUROC 0.994  CNN calls 0 (0.0%)
+2026-11-25 12:17:00,177 | INFO    | [val] hybrid_small   event 1/1  FA/h 0.00  lat 6.0s  AUROC 0.978  CNN calls 149 (3.0%)
+2026-11-25 12:17:00,177 | INFO    | [val] snn_large      event 1/1  FA/h 1.11  lat 4.0s  AUROC 0.997  CNN calls 0 (0.0%)
+2026-11-25 12:17:00,177 | INFO    | [val] hybrid_large   event 1/1  FA/h 0.00  lat 6.0s  AUROC 0.967  CNN calls 73 (1.5%)
+2026-11-25 12:17:00,177 | INFO    | [val] hybrid_small_event_only_rule event 1/1  FA/h 0.00  lat 28.0s  AUROC 0.511  CNN calls 1 (0.0%)
+2026-11-25 12:17:00,177 | INFO    | [val] hybrid_large_event_only_rule event 1/1  FA/h 0.00  lat 28.0s  AUROC 0.511  CNN calls 1 (0.0%)
+2026-11-25 12:17:00,177 | INFO    | [test] cnn            event 2/2  FA/h 2.24  lat 7.5s  AUROC 0.991  CNN calls 33802 (100.0%)
+2026-11-25 12:17:00,177 | INFO    | [test] snn_small      event 2/2  FA/h 9.67  lat 6.5s  AUROC 0.976  CNN calls 0 (0.0%)
+2026-11-25 12:17:00,177 | INFO    | [test] hybrid_small   event 2/2  FA/h 2.24  lat 7.5s  AUROC 0.979  CNN calls 9718 (28.7%)
+2026-11-25 12:17:00,177 | INFO    | [test] snn_large      event 2/2  FA/h 10.04  lat 6.5s  AUROC 0.986  CNN calls 0 (0.0%)
+2026-11-25 12:17:00,177 | INFO    | [test] hybrid_large   event 2/2  FA/h 2.24  lat 7.5s  AUROC 0.982  CNN calls 3699 (10.9%)
+2026-11-25 12:17:00,177 | INFO    | [test] hybrid_small_event_only_rule event 2/2  FA/h 0.69  lat 22.5s  AUROC 0.654  CNN calls 261 (0.8%)
+2026-11-25 12:17:00,177 | INFO    | [test] hybrid_large_event_only_rule event 2/2  FA/h 0.53  lat 23.5s  AUROC 0.680  CNN calls 212 (0.6%)
+2026-11-25 12:17:00,177 | INFO    | === stage: report ===
+2026-11-25 12:17:00,182 | ERROR   | stage failed: ValueError: invalid literal for int() with base 10: '2/2'
+2026-11-25 12:17:12,844 | INFO    | === stage: report ===
+2026-11-25 12:17:12,859 | INFO    | wrote results_table.md
+                               CNN Only SNN-small (32) Only Hybrid (SNN-small) SNN-large (128-128) Only Hybrid (SNN-large)
+Seizures detected                   2/2                 2/2                2/2                      2/2                2/2
+Event sensitivity                  1.00                1.00               1.00                     1.00               1.00
+False alarms/hour                  2.24                9.67               2.24                    10.04               2.24
+Detection latency (mean)          7.5 s               6.5 s              7.5 s                    6.5 s              7.5 s
+AUROC (window level)             0.9907              0.9764             0.9791                   0.9861             0.9823
+CNN inference calls              33,802                   0              9,718                        0              3,699
+CNN computation reduction          0.0%              100.0%              71.3%                   100.0%              89.1%
+CNN MACs                       5.27e+11                   0           1.52e+11                        0           5.77e+10
+SNN synaptic ops (SOPs)               0            1.57e+09           1.57e+09                 1.99e+10           1.99e+10
+Total ops, unweighted MAC+SOP  5.27e+11            1.57e+09           1.53e+11                 1.99e+10           7.76e+10
+2026-11-25 12:17:12,859 | INFO    | done
+2026-11-25 12:17:18,637 | INFO    | === stage: plots ===
+2026-11-25 12:17:32,470 | INFO    | figure fig01_raw_eeg_with_seizure
+2026-11-25 12:17:40,161 | INFO    | === stage: plots ===
+2026-11-25 12:17:40,770 | INFO    | figure fig01_raw_eeg_with_seizure
+2026-11-25 12:17:41,058 | INFO    | figure fig02_eeg_to_spike_encoding
+2026-11-25 12:17:41,540 | INFO    | figure fig03_snn_raster_small
+2026-11-25 12:17:42,338 | INFO    | figure fig03_snn_raster_large
+2026-11-25 12:17:42,920 | INFO    | figure fig04_training_curves
+2026-11-25 12:17:43,256 | INFO    | figure fig05_roc_and_pr_curves
+2026-11-25 12:17:43,576 | INFO    | figure fig06_confusion_matrices
+2026-11-25 12:17:43,789 | INFO    | figure fig07_threshold_vs_event_sensitivity
+2026-11-25 12:17:43,994 | INFO    | figure fig08_threshold_vs_cnn_activation
+2026-11-25 12:17:44,218 | INFO    | figure fig09_sensitivity_vs_computation_tradeoff
+2026-11-25 12:17:44,322 | INFO    | figure fig10_cnn_inference_counts
+2026-11-25 12:17:44,685 | INFO    | figure fig11_operation_count_comparison
+2026-11-25 12:17:45,030 | INFO    | figure fig12_system_timeline_small_chb01_21
+2026-11-25 12:17:45,330 | INFO    | figure fig12_system_timeline_small_chb01_21_zoom
+2026-11-25 12:17:45,624 | INFO    | figure fig12_system_timeline_large_chb01_21
+2026-11-25 12:17:45,946 | INFO    | figure fig12_system_timeline_large_chb01_21_zoom
+2026-11-25 12:17:46,262 | INFO    | figure fig12_system_timeline_small_chb01_26
+2026-11-25 12:17:46,603 | INFO    | figure fig12_system_timeline_small_chb01_26_zoom
+2026-11-25 12:17:46,924 | INFO    | figure fig12_system_timeline_large_chb01_26
+2026-11-25 12:17:47,274 | INFO    | figure fig12_system_timeline_large_chb01_26_zoom
+2026-11-25 12:17:47,274 | INFO    | done
+2026-11-25 12:19:06,300 | INFO    | === stage: plots ===
+2026-11-25 12:19:07,513 | INFO    | figure fig01_raw_eeg_with_seizure
+2026-11-25 12:19:08,195 | INFO    | figure fig02_eeg_to_spike_encoding
+2026-11-25 12:19:08,757 | INFO    | figure fig03_snn_raster_small
+2026-11-25 12:19:10,472 | INFO    | figure fig03_snn_raster_large
+2026-11-25 12:19:12,450 | INFO    | figure fig04_training_curves
+2026-11-25 12:19:13,747 | INFO    | figure fig05_roc_and_pr_curves
+2026-11-25 12:19:14,552 | INFO    | figure fig06_confusion_matrices
+2026-11-25 12:19:15,293 | INFO    | figure fig07_threshold_vs_event_sensitivity
+2026-11-25 12:19:15,619 | INFO    | figure fig08_threshold_vs_cnn_activation
+2026-11-25 12:19:15,871 | INFO    | figure fig09_sensitivity_vs_computation_tradeoff
+2026-11-25 12:19:15,984 | INFO    | figure fig10_cnn_inference_counts
+2026-11-25 12:19:16,371 | INFO    | figure fig11_operation_count_comparison
+2026-11-25 12:19:16,740 | INFO    | figure fig12_system_timeline_small_chb01_21
+2026-11-25 12:19:17,891 | INFO    | figure fig12_system_timeline_small_chb01_21_zoom
+2026-11-25 12:19:18,464 | INFO    | figure fig12_system_timeline_large_chb01_21
+2026-11-25 12:19:18,908 | INFO    | figure fig12_system_timeline_large_chb01_21_zoom
+2026-11-25 12:19:19,265 | INFO    | figure fig12_system_timeline_small_chb01_26
+2026-11-25 12:19:19,827 | INFO    | figure fig12_system_timeline_small_chb01_26_zoom
+2026-11-25 12:19:20,176 | INFO    | figure fig12_system_timeline_large_chb01_26
+2026-11-25 12:19:20,531 | INFO    | figure fig12_system_timeline_large_chb01_26_zoom
+2026-11-25 12:19:20,531 | INFO    | === stage: report ===
+2026-11-25 12:19:21,538 | INFO    | wrote results_table.md
+                               CNN Only SNN-small (32) Only Hybrid (SNN-small) SNN-large (128-128) Only Hybrid (SNN-large)
+Seizures detected                   2/2                 2/2                2/2                      2/2                2/2
+Event sensitivity                  1.00                1.00               1.00                     1.00               1.00
+False alarms/hour                  2.24                9.67               2.24                    10.04               2.24
+Detection latency (mean)          7.5 s               6.5 s              7.5 s                    6.5 s              7.5 s
+AUROC (window level)             0.9907              0.9764             0.9791                   0.9861             0.9823
+CNN inference calls              33,802                   0              9,718                        0              3,699
+CNN computation reduction          0.0%              100.0%              71.3%                   100.0%              89.1%
+CNN MACs                       5.27e+11                   0           1.52e+11                        0           5.77e+10
+SNN synaptic ops (SOPs)               0            1.57e+09           1.57e+09                 1.99e+10           1.99e+10
+Total ops, unweighted MAC+SOP  5.27e+11            1.57e+09           1.53e+11                 1.99e+10           7.76e+10
+2026-11-25 12:19:21,538 | INFO    | done
+2026-11-25 12:19:31,575 | INFO    | === stage: download ===
+2026-11-25 12:19:31,580 | INFO    | 40 recordings in range, 40 already present, 0 to download
+2026-11-25 12:19:31,592 | INFO    | === stage: verify ===
+2026-11-25 12:19:31,595 | WARNING | recording numbers [28, 35] in range 21-42 are not part of the dataset
+2026-11-25 12:19:31,595 | INFO    | verified 40 recordings, 7 annotated seizures
+2026-11-25 12:19:31,595 | INFO    | train recordings 17 seizures 4
+2026-11-25 12:19:31,595 | INFO    | val   recordings 3 seizures 1
+2026-11-25 12:19:31,595 | INFO    | test  recordings 20 seizures 2
+2026-11-25 12:19:31,596 | INFO    | === stage: preprocess ===
+2026-11-25 12:19:31,596 | INFO    | preprocessing cache found: cache/chb01/5139bc80ad
+2026-11-25 12:19:31,596 | INFO    | === stage: sanity ===
+2026-11-25 12:19:31,647 | INFO    | train {'recordings': 17, 'seizures': 4, 'windows': 30549, 'ictal_windows': 82, 'ictal_pct': 0.268, 'hours': 16.97}
+2026-11-25 12:19:31,660 | INFO    | val   {'recordings': 3, 'seizures': 1, 'windows': 4922, 'ictal_windows': 46, 'ictal_pct': 0.935, 'hours': 2.73}
+2026-11-25 12:19:31,691 | INFO    | test  {'recordings': 20, 'seizures': 2, 'windows': 33802, 'ictal_windows': 98, 'ictal_pct': 0.29, 'hours': 18.78}
+2026-11-25 12:19:31,891 | INFO    | delta event density: {'small_ictal_events_per_sample_per_channel': 0.3162, 'small_interictal_events_per_sample_per_channel': 0.124, 'large_ictal_events_per_sample_per_channel': 0.3162, 'large_interictal_events_per_sample_per_channel': 0.124}
+2026-11-25 12:19:31,892 | INFO    | sanity checks passed
+2026-11-25 12:19:31,892 | INFO    | === stage: train_cnn ===
+2026-11-25 12:19:31,893 | INFO    | cached: results/exp1/cnn/best.pt
+2026-11-25 12:19:31,893 | INFO    | === stage: train_snn ===
+2026-11-25 12:19:31,893 | INFO    | cached: results/exp1/snn_small/best.pt
+2026-11-25 12:19:31,893 | INFO    | cached: results/exp1/snn_large/best.pt
+2026-11-25 12:19:31,893 | INFO    | === stage: score ===
+2026-11-25 12:19:31,893 | INFO    | cached scores
+2026-11-25 12:19:31,893 | INFO    | === stage: threshold ===
+2026-11-25 12:19:31,907 | INFO    | validation CNN-only event sensitivity 1.00 (1/1), window sensitivity 0.957, latency 6.0s -> required hybrid event sensitivity 1.00
+2026-11-25 12:19:32,618 | INFO    | SNN-small frozen activation threshold 0.0413 -> 3.03% CNN calls (val hybrid event sens 1.00, window sens 0.935, FA/h 0.00)
+2026-11-25 12:19:32,618 | INFO    | SNN-small literal event-only rule would give threshold 0.9998 -> 0.02% CNN calls (degenerate: 1 validation seizure)
+2026-11-25 12:19:33,306 | INFO    | SNN-large frozen activation threshold 0.1000 -> 1.48% CNN calls (val hybrid event sens 1.00, window sens 0.913, FA/h 0.00)
+2026-11-25 12:19:33,306 | INFO    | SNN-large literal event-only rule would give threshold 1.0000 -> 0.02% CNN calls (degenerate: 1 validation seizure)
+2026-11-25 12:19:33,306 | INFO    | === stage: evaluate ===
+2026-11-25 12:19:39,039 | INFO    | [val] cnn            event 1/1  FA/h 0.00  lat 6.0s  AUROC 1.000  CNN calls 4922 (100.0%)
+2026-11-25 12:19:39,039 | INFO    | [val] snn_small      event 1/1  FA/h 0.74  lat 6.0s  AUROC 0.994  CNN calls 0 (0.0%)
+2026-11-25 12:19:39,039 | INFO    | [val] hybrid_small   event 1/1  FA/h 0.00  lat 6.0s  AUROC 0.978  CNN calls 149 (3.0%)
+2026-11-25 12:19:39,039 | INFO    | [val] snn_large      event 1/1  FA/h 1.11  lat 4.0s  AUROC 0.997  CNN calls 0 (0.0%)
+2026-11-25 12:19:39,039 | INFO    | [val] hybrid_large   event 1/1  FA/h 0.00  lat 6.0s  AUROC 0.967  CNN calls 73 (1.5%)
+2026-11-25 12:19:39,039 | INFO    | [val] hybrid_small_event_only_rule event 1/1  FA/h 0.00  lat 28.0s  AUROC 0.511  CNN calls 1 (0.0%)
+2026-11-25 12:19:39,039 | INFO    | [val] hybrid_large_event_only_rule event 1/1  FA/h 0.00  lat 28.0s  AUROC 0.511  CNN calls 1 (0.0%)
+2026-11-25 12:19:39,039 | INFO    | [test] cnn            event 2/2  FA/h 2.24  lat 7.5s  AUROC 0.991  CNN calls 33802 (100.0%)
+2026-11-25 12:19:39,039 | INFO    | [test] snn_small      event 2/2  FA/h 9.67  lat 6.5s  AUROC 0.976  CNN calls 0 (0.0%)
+2026-11-25 12:19:39,039 | INFO    | [test] hybrid_small   event 2/2  FA/h 2.24  lat 7.5s  AUROC 0.979  CNN calls 9718 (28.7%)
+2026-11-25 12:19:39,039 | INFO    | [test] snn_large      event 2/2  FA/h 10.04  lat 6.5s  AUROC 0.986  CNN calls 0 (0.0%)
+2026-11-25 12:19:39,039 | INFO    | [test] hybrid_large   event 2/2  FA/h 2.24  lat 7.5s  AUROC 0.982  CNN calls 3699 (10.9%)
+2026-11-25 12:19:39,039 | INFO    | [test] hybrid_small_event_only_rule event 2/2  FA/h 0.69  lat 22.5s  AUROC 0.654  CNN calls 261 (0.8%)
+2026-11-25 12:19:39,039 | INFO    | [test] hybrid_large_event_only_rule event 2/2  FA/h 0.53  lat 23.5s  AUROC 0.680  CNN calls 212 (0.6%)
+2026-11-25 12:19:39,040 | INFO    | === stage: plots ===
+2026-11-25 12:19:39,704 | INFO    | figure fig01_raw_eeg_with_seizure
+2026-11-25 12:19:40,010 | INFO    | figure fig02_eeg_to_spike_encoding
+2026-11-25 12:19:40,460 | INFO    | figure fig03_snn_raster_small
+2026-11-25 12:19:41,326 | INFO    | figure fig03_snn_raster_large
+2026-11-25 12:19:41,894 | INFO    | figure fig04_training_curves
+2026-11-25 12:19:42,260 | INFO    | figure fig05_roc_and_pr_curves
+2026-11-25 12:19:42,567 | INFO    | figure fig06_confusion_matrices
+2026-11-25 12:19:42,741 | INFO    | figure fig07_threshold_vs_event_sensitivity
+2026-11-25 12:19:42,982 | INFO    | figure fig08_threshold_vs_cnn_activation
+2026-11-25 12:19:43,203 | INFO    | figure fig09_sensitivity_vs_computation_tradeoff
+2026-11-25 12:19:43,310 | INFO    | figure fig10_cnn_inference_counts
+2026-11-25 12:19:43,727 | INFO    | figure fig11_operation_count_comparison
+2026-11-25 12:19:44,047 | INFO    | figure fig12_system_timeline_small_chb01_21
+2026-11-25 12:19:44,394 | INFO    | figure fig12_system_timeline_small_chb01_21_zoom
+2026-11-25 12:19:44,701 | INFO    | figure fig12_system_timeline_large_chb01_21
+2026-11-25 12:19:45,004 | INFO    | figure fig12_system_timeline_large_chb01_21_zoom
+2026-11-25 12:19:45,363 | INFO    | figure fig12_system_timeline_small_chb01_26
+2026-11-25 12:19:45,676 | INFO    | figure fig12_system_timeline_small_chb01_26_zoom
+2026-11-25 12:19:46,019 | INFO    | figure fig12_system_timeline_large_chb01_26
+2026-11-25 12:19:46,364 | INFO    | figure fig12_system_timeline_large_chb01_26_zoom
+2026-11-25 12:19:46,365 | INFO    | === stage: report ===
+2026-11-25 12:19:47,478 | INFO    | wrote results_table.md
+                               CNN Only SNN-small (32) Only Hybrid (SNN-small) SNN-large (128-128) Only Hybrid (SNN-large)
+Seizures detected                   2/2                 2/2                2/2                      2/2                2/2
+Event sensitivity                  1.00                1.00               1.00                     1.00               1.00
+False alarms/hour                  2.24                9.67               2.24                    10.04               2.24
+Detection latency (mean)          7.5 s               6.5 s              7.5 s                    6.5 s              7.5 s
+AUROC (window level)             0.9907              0.9764             0.9791                   0.9861             0.9823
+CNN inference calls              33,802                   0              9,718                        0              3,699
+CNN computation reduction          0.0%              100.0%              71.3%                   100.0%              89.1%
+CNN MACs                       5.27e+11                   0           1.52e+11                        0           5.77e+10
+SNN synaptic ops (SOPs)               0            1.57e+09           1.57e+09                 1.99e+10           1.99e+10
+Total ops, unweighted MAC+SOP  5.27e+11            1.57e+09           1.53e+11                 1.99e+10           7.76e+10
+2026-11-25 12:19:47,478 | INFO    | done
+2026-11-25 12:19:56,032 | INFO    | === stage: plots ===
+2026-11-25 12:19:56,615 | INFO    | figure fig01_raw_eeg_with_seizure
+2026-11-25 12:19:56,882 | INFO    | figure fig02_eeg_to_spike_encoding
+2026-11-25 12:19:57,332 | INFO    | figure fig03_snn_raster_small
+2026-11-25 12:19:58,073 | INFO    | figure fig03_snn_raster_large
+2026-11-25 12:19:58,796 | INFO    | figure fig04_training_curves
+2026-11-25 12:19:59,111 | INFO    | figure fig05_roc_and_pr_curves
+2026-11-25 12:19:59,425 | INFO    | figure fig06_confusion_matrices
+2026-11-25 12:19:59,588 | INFO    | figure fig07_threshold_vs_event_sensitivity
+2026-11-25 12:19:59,782 | INFO    | figure fig08_threshold_vs_cnn_activation
+2026-11-25 12:19:59,987 | INFO    | figure fig09_sensitivity_vs_computation_tradeoff
+2026-11-25 12:20:00,126 | INFO    | figure fig10_cnn_inference_counts
+2026-11-25 12:20:00,432 | INFO    | figure fig11_operation_count_comparison
+2026-11-25 12:20:00,752 | INFO    | figure fig12_system_timeline_small_chb01_21
+2026-11-25 12:20:01,032 | INFO    | figure fig12_system_timeline_small_chb01_21_zoom
+2026-11-25 12:20:01,313 | INFO    | figure fig12_system_timeline_large_chb01_21
+2026-11-25 12:20:01,633 | INFO    | figure fig12_system_timeline_large_chb01_21_zoom
+2026-11-25 12:20:01,942 | INFO    | figure fig12_system_timeline_small_chb01_26
+2026-11-25 12:20:02,274 | INFO    | figure fig12_system_timeline_small_chb01_26_zoom
+2026-11-25 12:20:02,595 | INFO    | figure fig12_system_timeline_large_chb01_26
+2026-11-25 12:20:02,939 | INFO    | figure fig12_system_timeline_large_chb01_26_zoom
+2026-11-25 12:20:02,940 | INFO    | done

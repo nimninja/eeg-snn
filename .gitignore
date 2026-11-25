@@ -4,11 +4,14 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 
-# Data and artifacts (CHB-MIT is ~40 GB, never commit it)
-data/
-cache/
-runs/
-checkpoints/
+# Raw dataset and caches (CHB-MIT is ~40 GB; chb01 alone is 1.6 GB). Anchored so src/eeg_snn/data/ is NOT ignored.
+/data/
+/cache/
+/runs/
+/checkpoints/
 *.edf
 *.npy
 *.pt
+
+# ...but the trained model checkpoints that are experiment deliverables are kept.
+!results/**/*.pt

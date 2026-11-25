@@ -1,0 +1,117 @@
+{
+  "seed": 0,
+  "out_dir": "results/exp1",
+  "device_cnn": "auto",
+  "device_snn": "cpu",
+  "threads": 0,
+  "data": {
+    "root": "data/chb-mit",
+    "cache_dir": "cache",
+    "patient": "chb01",
+    "train_records": [
+      1,
+      17
+    ],
+    "val_records": [
+      18,
+      20
+    ],
+    "test_records": [
+      21,
+      42
+    ],
+    "expected_seizures": {
+      "train": 4,
+      "val": 1,
+      "test": 2
+    },
+    "base_url": "https://physionet.org/files/chbmit/1.0.0"
+  },
+  "preprocess": {
+    "fs": 256,
+    "win_s": 8.0,
+    "stride_s": 2.0,
+    "min_overlap": 0.5,
+    "band_hz": [
+      0.5,
+      40.0
+    ],
+    "filter_order": 4,
+    "clip_sigma": 10.0
+  },
+  "cnn": {
+    "channels": [
+      32,
+      64
+    ],
+    "kernel": 7,
+    "pool": 4,
+    "dropout": 0.2
+  },
+  "snns": {
+    "small": {
+      "hidden": [
+        32
+      ],
+      "beta": 0.9,
+      "threshold": 1.0,
+      "enc_threshold": 0.5,
+      "learn_beta": false,
+      "logit_scale": 20.0,
+      "rate_reg": 0.0,
+      "bias": true,
+      "slope": 25.0
+    },
+    "large": {
+      "hidden": [
+        128,
+        128
+      ],
+      "beta": 0.9,
+      "threshold": 1.0,
+      "enc_threshold": 0.5,
+      "learn_beta": false,
+      "logit_scale": 20.0,
+      "rate_reg": 0.0,
+      "bias": true,
+      "slope": 25.0
+    }
+  },
+  "train_cnn": {
+    "epochs": 40,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "neg_per_pos": 10,
+    "pos_weight": 2.0,
+    "jitter_s": 0.5,
+    "patience": 10,
+    "select_metric": "loss",
+    "val_every": 1,
+    "grad_clip": 5.0
+  },
+  "train_snn": {
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.002,
+    "weight_decay": 0.0,
+    "neg_per_pos": 10,
+    "pos_weight": 3.0,
+    "jitter_s": 0.5,
+    "patience": 10,
+    "select_metric": "loss",
+    "val_every": 2,
+    "grad_clip": 5.0
+  },
+  "eval": {
+    "cnn_threshold": 0.5,
+    "snn_only_threshold": 0.5,
+    "n_thresholds": 201,
+    "required_event_sensitivity": null,
+    "window_sensitivity_retention": 0.95,
+    "max_extra_latency_s": 4.0,
+    "event_tolerance_s": 4.0,
+    "merge_gap_s": 30.0,
+    "stream_batch": 32
+  }
+}

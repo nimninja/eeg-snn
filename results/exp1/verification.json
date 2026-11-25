@@ -1,0 +1,213 @@
+{
+  "per_split": {
+    "train": {
+      "recordings": 17,
+      "seizures": 4
+    },
+    "val": {
+      "recordings": 3,
+      "seizures": 1
+    },
+    "test": {
+      "recordings": 20,
+      "seizures": 2
+    }
+  },
+  "recordings": {
+    "chb01_01": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_02": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_03": {
+      "seizures": [
+        [
+          2996.0,
+          3036.0
+        ]
+      ],
+      "n_bytes": 42399744
+    },
+    "chb01_04": {
+      "seizures": [
+        [
+          1467.0,
+          1494.0
+        ]
+      ],
+      "n_bytes": 42399744
+    },
+    "chb01_05": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_06": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_07": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_08": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_09": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_10": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_11": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_12": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_13": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_14": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_15": {
+      "seizures": [
+        [
+          1732.0,
+          1772.0
+        ]
+      ],
+      "n_bytes": 42399744
+    },
+    "chb01_16": {
+      "seizures": [
+        [
+          1015.0,
+          1066.0
+        ]
+      ],
+      "n_bytes": 42399744
+    },
+    "chb01_17": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_18": {
+      "seizures": [
+        [
+          1720.0,
+          1810.0
+        ]
+      ],
+      "n_bytes": 42399744
+    },
+    "chb01_19": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_20": {
+      "seizures": [],
+      "n_bytes": 31365632
+    },
+    "chb01_21": {
+      "seizures": [
+        [
+          327.0,
+          420.0
+        ]
+      ],
+      "n_bytes": 42399744
+    },
+    "chb01_22": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_23": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_24": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_25": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_26": {
+      "seizures": [
+        [
+          1862.0,
+          1963.0
+        ]
+      ],
+      "n_bytes": 27385344
+    },
+    "chb01_27": {
+      "seizures": [],
+      "n_bytes": 7071744
+    },
+    "chb01_29": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_30": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_31": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_32": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_33": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_34": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_36": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_37": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_38": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_39": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_40": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_41": {
+      "seizures": [],
+      "n_bytes": 42399744
+    },
+    "chb01_42": {
+      "seizures": [],
+      "n_bytes": 42399744
+    }
+  }
+}

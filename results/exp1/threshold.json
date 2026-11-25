@@ -1,0 +1,103 @@
+{
+  "frozen_on": "validation recordings only",
+  "thresholds": {
+    "small": {
+      "threshold": 0.04130730379300428,
+      "required_event_sensitivity": 1.0,
+      "min_window_sensitivity": 0.908695652173913,
+      "max_latency_s": 10.0,
+      "val_at_threshold": {
+        "threshold": 0.04130730379300428,
+        "sentinel_event_sensitivity": 1.0,
+        "hybrid_event_sensitivity": 1.0,
+        "hybrid_n_detected": 1.0,
+        "cnn_calls": 149.0,
+        "cnn_call_pct": 3.0272247054043073,
+        "cnn_reduction_pct": 96.97277529459569,
+        "hybrid_fa_per_hour": 0.0,
+        "sentinel_fa_per_hour": 9.60196963479688,
+        "hybrid_latency_mean_s": 6.0,
+        "window_sensitivity": 0.9347826086956522,
+        "window_specificity": 1.0,
+        "total_ops_unweighted": 2476907920.0
+      },
+      "event_only_rule": {
+        "threshold": 0.9997635670349102,
+        "val_at_threshold": {
+          "threshold": 0.9997635670349102,
+          "sentinel_event_sensitivity": 1.0,
+          "hybrid_event_sensitivity": 1.0,
+          "hybrid_n_detected": 1.0,
+          "cnn_calls": 1.0,
+          "cnn_call_pct": 0.02031694433157253,
+          "cnn_reduction_pct": 99.97968305566842,
+          "hybrid_fa_per_hour": 0.0,
+          "sentinel_fa_per_hour": 0.0,
+          "hybrid_latency_mean_s": 28.0,
+          "window_sensitivity": 0.021739130434782608,
+          "window_specificity": 1.0,
+          "total_ops_unweighted": 168448912.0
+        }
+      }
+    },
+    "large": {
+      "threshold": 0.1,
+      "required_event_sensitivity": 1.0,
+      "min_window_sensitivity": 0.908695652173913,
+      "max_latency_s": 10.0,
+      "val_at_threshold": {
+        "threshold": 0.1,
+        "sentinel_event_sensitivity": 1.0,
+        "hybrid_event_sensitivity": 1.0,
+        "hybrid_n_detected": 1.0,
+        "cnn_calls": 73.0,
+        "cnn_call_pct": 1.4831369362047948,
+        "cnn_reduction_pct": 98.5168630637952,
+        "hybrid_fa_per_hour": 0.0,
+        "sentinel_fa_per_hour": 3.323758719737382,
+        "hybrid_latency_mean_s": 6.0,
+        "window_sensitivity": 0.9130434782608695,
+        "window_specificity": 1.0,
+        "total_ops_unweighted": 3291974528.0
+      },
+      "event_only_rule": {
+        "threshold": 0.9999991797631487,
+        "val_at_threshold": {
+          "threshold": 0.9999991797631487,
+          "sentinel_event_sensitivity": 1.0,
+          "hybrid_event_sensitivity": 1.0,
+          "hybrid_n_detected": 1.0,
+          "cnn_calls": 1.0,
+          "cnn_call_pct": 0.02031694433157253,
+          "cnn_reduction_pct": 99.97968305566842,
+          "hybrid_fa_per_hour": 0.0,
+          "sentinel_fa_per_hour": 0.0,
+          "hybrid_latency_mean_s": 28.0,
+          "window_sensitivity": 0.021739130434782608,
+          "window_specificity": 1.0,
+          "total_ops_unweighted": 2168940416.0
+        }
+      }
+    }
+  },
+  "val_cnn_only_event": {
+    "n_seizures": 1,
+    "n_detected": 1,
+    "event_sensitivity": 1.0,
+    "false_alarms": 0,
+    "false_positive_decisions": 0,
+    "interictal_hours": 2.707777777777778,
+    "fa_per_hour": 0.0,
+    "latency_mean_s": 6.0,
+    "latency_median_s": 6.0,
+    "per_seizure": [
+      {
+        "record": "chb01_18",
+        "onset": 1720.0,
+        "offset": 1810.0,
+        "detected": true,
+        "latency_s": 6.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+,CNN Only,SNN-small (32) Only,Hybrid (SNN-small),SNN-large (128-128) Only,Hybrid (SNN-large)
+Seizures detected,1/1,1/1,1/1,1/1,1/1
+Event sensitivity,1.00,1.00,1.00,1.00,1.00
+False alarms/hour,0.00,0.74,0.00,1.11,0.00
+Detection latency (mean),6.0 s,6.0 s,6.0 s,4.0 s,6.0 s
+AUROC (window level),1.0000,0.9939,0.9778,0.9972,0.9672
+CNN inference calls,"4,922",0,149,0,73
+CNN computation reduction,0.0%,100.0%,97.0%,100.0%,98.5%
+CNN MACs,7.68e+10,0,2.32e+09,0,1.14e+09
+SNN synaptic ops (SOPs),0,1.53e+08,1.53e+08,2.15e+09,2.15e+09
+"Total ops, unweighted MAC+SOP",7.68e+10,1.53e+08,2.48e+09,2.15e+09,3.29e+09
+False alarms (count),0,2,0,3,0
+False-positive decisions,0,7,0,8,0
+Interictal hours evaluated,2.71,2.71,2.71,2.71,2.71
+Window sensitivity,0.957,0.587,0.935,0.804,0.913
+Window specificity,1.0000,0.9986,1.0000,0.9984,1.0000
+Window precision,1.000,0.794,1.000,0.822,1.000
+Window F1,0.978,0.675,0.966,0.813,0.955
+Window balanced accuracy,0.978,0.793,0.967,0.901,0.957
+Window accuracy,0.9996,0.9947,0.9994,0.9965,0.9992
+AUPRC (window level),0.996,0.761,0.956,0.885,0.934

@@ -1,0 +1,823 @@
+{
+  "macs_per_cnn_call": 15597696,
+  "frozen_thresholds": {
+    "small": 0.04130730379300428,
+    "large": 0.1
+  },
+  "val": {
+    "cnn": {
+      "window": {
+        "accuracy": 0.9995936611133686,
+        "balanced_accuracy": 0.9782608695652174,
+        "sensitivity": 0.9565217391304348,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9777777777777777,
+        "tp": 44,
+        "tn": 4876,
+        "fp": 0,
+        "fn": 2,
+        "auroc": 0.9999554160573528,
+        "auprc": 0.9961180124223602
+      },
+      "event": {
+        "n_seizures": 1,
+        "n_detected": 1,
+        "event_sensitivity": 1.0,
+        "false_alarms": 0,
+        "false_positive_decisions": 0,
+        "interictal_hours": 2.707777777777778,
+        "fa_per_hour": 0.0,
+        "latency_mean_s": 6.0,
+        "latency_median_s": 6.0,
+        "per_seizure": [
+          {
+            "record": "chb01_18",
+            "onset": 1720.0,
+            "offset": 1810.0,
+            "detected": true,
+            "latency_s": 6.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 4922,
+        "cnn_calls": 4922,
+        "cnn_call_fraction": 1.0,
+        "cnn_macs": 76771859712.0,
+        "snn_sops": 0.0,
+        "total_ops_unweighted": 76771859712.0
+      }
+    },
+    "snn_small": {
+      "window": {
+        "accuracy": 0.9947175944737912,
+        "balanced_accuracy": 0.792760459392945,
+        "sensitivity": 0.5869565217391305,
+        "specificity": 0.9985643970467596,
+        "precision": 0.7941176470588235,
+        "f1": 0.675,
+        "tp": 27,
+        "tn": 4869,
+        "fp": 7,
+        "fn": 19,
+        "auroc": 0.993889770660199,
+        "auprc": 0.761280302119068
+      },
+      "event": {
+        "n_seizures": 1,
+        "n_detected": 1,
+        "event_sensitivity": 1.0,
+        "false_alarms": 2,
+        "false_positive_decisions": 7,
+        "interictal_hours": 2.707777777777778,
+        "fa_per_hour": 0.7386130488305294,
+        "latency_mean_s": 6.0,
+        "latency_median_s": 6.0,
+        "per_seizure": [
+          {
+            "record": "chb01_18",
+            "onset": 1720.0,
+            "offset": 1810.0,
+            "detected": true,
+            "latency_s": 6.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 4922,
+        "cnn_calls": 0,
+        "cnn_call_fraction": 0.0,
+        "cnn_macs": 0.0,
+        "snn_sops": 152851216.0,
+        "total_ops_unweighted": 152851216.0
+      },
+      "stream": {
+        "steps": 2524672,
+        "seconds": 9862.0,
+        "sop_total": 152851216.0,
+        "input_event_density": 0.048764684415770976,
+        "hidden_rates": [
+          0.06821999698877335
+        ],
+        "output_rates": [
+          0.4343094825744629,
+          0.12659664452075958
+        ],
+        "input_events_total": 4432134.0
+      }
+    },
+    "hybrid_small": {
+      "window": {
+        "accuracy": 0.9993904916700528,
+        "balanced_accuracy": 0.9673913043478262,
+        "sensitivity": 0.9347826086956522,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9662921348314606,
+        "tp": 43,
+        "tn": 4876,
+        "fp": 0,
+        "fn": 3,
+        "auroc": 0.9777793629846275,
+        "auprc": 0.9555404739467609
+      },
+      "event": {
+        "n_seizures": 1,
+        "n_detected": 1,
+        "event_sensitivity": 1.0,
+        "false_alarms": 0,
+        "false_positive_decisions": 0,
+        "interictal_hours": 2.707777777777778,
+        "fa_per_hour": 0.0,
+        "latency_mean_s": 6.0,
+        "latency_median_s": 6.0,
+        "per_seizure": [
+          {
+            "record": "chb01_18",
+            "onset": 1720.0,
+            "offset": 1810.0,
+            "detected": true,
+            "latency_s": 6.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 4922,
+        "cnn_calls": 149,
+        "cnn_call_fraction": 0.03027224705404307,
+        "cnn_macs": 2324056704.0,
+        "snn_sops": 152851216.0,
+        "total_ops_unweighted": 2476907920.0
+      },
+      "stream": {
+        "steps": 2524672,
+        "seconds": 9862.0,
+        "sop_total": 152851216.0,
+        "input_event_density": 0.048764684415770976,
+        "hidden_rates": [
+          0.06821999698877335
+        ],
+        "output_rates": [
+          0.4343094825744629,
+          0.12659664452075958
+        ],
+        "input_events_total": 4432134.0
+      }
+    },
+    "extra": {
+      "hybrid_small_event_only_rule": {
+        "window": {
+          "accuracy": 0.9908573750507924,
+          "balanced_accuracy": 0.5108695652173914,
+          "sensitivity": 0.021739130434782608,
+          "specificity": 1.0,
+          "precision": 1.0,
+          "f1": 0.042553191489361694,
+          "tp": 1,
+          "tn": 4876,
+          "fp": 0,
+          "fn": 45,
+          "auroc": 0.5108695652173914,
+          "auprc": 0.030881755383990246
+        },
+        "event": {
+          "n_seizures": 1,
+          "n_detected": 1,
+          "event_sensitivity": 1.0,
+          "false_alarms": 0,
+          "false_positive_decisions": 0,
+          "interictal_hours": 2.707777777777778,
+          "fa_per_hour": 0.0,
+          "latency_mean_s": 28.0,
+          "latency_median_s": 28.0,
+          "per_seizure": [
+            {
+              "record": "chb01_18",
+              "onset": 1720.0,
+              "offset": 1810.0,
+              "detected": true,
+              "latency_s": 28.0
+            }
+          ]
+        },
+        "cost": {
+          "decisions": 4922,
+          "cnn_calls": 1,
+          "cnn_call_fraction": 0.0002031694433157253,
+          "cnn_macs": 15597696.0,
+          "snn_sops": 152851216.0,
+          "total_ops_unweighted": 168448912.0
+        }
+      },
+      "hybrid_large_event_only_rule": {
+        "window": {
+          "accuracy": 0.9908573750507924,
+          "balanced_accuracy": 0.5108695652173914,
+          "sensitivity": 0.021739130434782608,
+          "specificity": 1.0,
+          "precision": 1.0,
+          "f1": 0.042553191489361694,
+          "tp": 1,
+          "tn": 4876,
+          "fp": 0,
+          "fn": 45,
+          "auroc": 0.5108695652173914,
+          "auprc": 0.030881755383990246
+        },
+        "event": {
+          "n_seizures": 1,
+          "n_detected": 1,
+          "event_sensitivity": 1.0,
+          "false_alarms": 0,
+          "false_positive_decisions": 0,
+          "interictal_hours": 2.707777777777778,
+          "fa_per_hour": 0.0,
+          "latency_mean_s": 28.0,
+          "latency_median_s": 28.0,
+          "per_seizure": [
+            {
+              "record": "chb01_18",
+              "onset": 1720.0,
+              "offset": 1810.0,
+              "detected": true,
+              "latency_s": 28.0
+            }
+          ]
+        },
+        "cost": {
+          "decisions": 4922,
+          "cnn_calls": 1,
+          "cnn_call_fraction": 0.0002031694433157253,
+          "cnn_macs": 15597696.0,
+          "snn_sops": 2153342720.0,
+          "total_ops_unweighted": 2168940416.0
+        }
+      }
+    },
+    "snn_large": {
+      "window": {
+        "accuracy": 0.9965461194636327,
+        "balanced_accuracy": 0.9013535684987695,
+        "sensitivity": 0.8043478260869565,
+        "specificity": 0.9983593109105825,
+        "precision": 0.8222222222222222,
+        "f1": 0.8131868131868132,
+        "tp": 37,
+        "tn": 4868,
+        "fp": 8,
+        "fn": 9,
+        "auroc": 0.9972157327816813,
+        "auprc": 0.8848757416145878
+      },
+      "event": {
+        "n_seizures": 1,
+        "n_detected": 1,
+        "event_sensitivity": 1.0,
+        "false_alarms": 3,
+        "false_positive_decisions": 8,
+        "interictal_hours": 2.707777777777778,
+        "fa_per_hour": 1.107919573245794,
+        "latency_mean_s": 4.0,
+        "latency_median_s": 4.0,
+        "per_seizure": [
+          {
+            "record": "chb01_18",
+            "onset": 1720.0,
+            "offset": 1810.0,
+            "detected": true,
+            "latency_s": 4.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 4922,
+        "cnn_calls": 0,
+        "cnn_call_fraction": 0.0,
+        "cnn_macs": 0.0,
+        "snn_sops": 2153342720.0,
+        "total_ops_unweighted": 2153342720.0
+      },
+      "stream": {
+        "steps": 2524672,
+        "seconds": 9862.0,
+        "sop_total": 2153342720.0,
+        "input_event_density": 0.048764684415770976,
+        "hidden_rates": [
+          0.03746677562594414,
+          0.056079983711242676
+        ],
+        "output_rates": [
+          0.4089560806751251,
+          0.0423104465007782
+        ],
+        "input_events_total": 4432134.0
+      }
+    },
+    "hybrid_large": {
+      "window": {
+        "accuracy": 0.9991873222267371,
+        "balanced_accuracy": 0.9565217391304348,
+        "sensitivity": 0.9130434782608695,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1": 0.9545454545454545,
+        "tp": 42,
+        "tn": 4876,
+        "fp": 0,
+        "fn": 4,
+        "auroc": 0.9671773014231195,
+        "auprc": 0.9339743476494179
+      },
+      "event": {
+        "n_seizures": 1,
+        "n_detected": 1,
+        "event_sensitivity": 1.0,
+        "false_alarms": 0,
+        "false_positive_decisions": 0,
+        "interictal_hours": 2.707777777777778,
+        "fa_per_hour": 0.0,
+        "latency_mean_s": 6.0,
+        "latency_median_s": 6.0,
+        "per_seizure": [
+          {
+            "record": "chb01_18",
+            "onset": 1720.0,
+            "offset": 1810.0,
+            "detected": true,
+            "latency_s": 6.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 4922,
+        "cnn_calls": 73,
+        "cnn_call_fraction": 0.014831369362047948,
+        "cnn_macs": 1138631808.0,
+        "snn_sops": 2153342720.0,
+        "total_ops_unweighted": 3291974528.0
+      },
+      "stream": {
+        "steps": 2524672,
+        "seconds": 9862.0,
+        "sop_total": 2153342720.0,
+        "input_event_density": 0.048764684415770976,
+        "hidden_rates": [
+          0.03746677562594414,
+          0.056079983711242676
+        ],
+        "output_rates": [
+          0.4089560806751251,
+          0.0423104465007782
+        ],
+        "input_events_total": 4432134.0
+      }
+    }
+  },
+  "test": {
+    "cnn": {
+      "window": {
+        "accuracy": 0.9883734690255015,
+        "balanced_accuracy": 0.9687338025644627,
+        "sensitivity": 0.9489795918367347,
+        "specificity": 0.9884880132921908,
+        "precision": 0.19334719334719336,
+        "f1": 0.3212435233160622,
+        "tp": 93,
+        "tn": 33316,
+        "fp": 388,
+        "fn": 5,
+        "auroc": 0.9907162960128271,
+        "auprc": 0.1931172796101904
+      },
+      "event": {
+        "n_seizures": 2,
+        "n_detected": 2,
+        "event_sensitivity": 1.0,
+        "false_alarms": 42,
+        "false_positive_decisions": 388,
+        "interictal_hours": 18.72222222222222,
+        "fa_per_hour": 2.2433234421364987,
+        "latency_mean_s": 7.5,
+        "latency_median_s": 7.5,
+        "per_seizure": [
+          {
+            "record": "chb01_21",
+            "onset": 327.0,
+            "offset": 420.0,
+            "detected": true,
+            "latency_s": 7.0
+          },
+          {
+            "record": "chb01_26",
+            "onset": 1862.0,
+            "offset": 1963.0,
+            "detected": true,
+            "latency_s": 8.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 33802,
+        "cnn_calls": 33802,
+        "cnn_call_fraction": 1.0,
+        "cnn_macs": 527233320192.0,
+        "snn_sops": 0.0,
+        "total_ops_unweighted": 527233320192.0
+      }
+    },
+    "snn_small": {
+      "window": {
+        "accuracy": 0.945180758534998,
+        "balanced_accuracy": 0.9318130349695064,
+        "sensitivity": 0.9183673469387755,
+        "specificity": 0.9452587230002374,
+        "precision": 0.046511627906976744,
+        "f1": 0.08853910477127398,
+        "tp": 90,
+        "tn": 31859,
+        "fp": 1845,
+        "fn": 8,
+        "auroc": 0.9764136576776449,
+        "auprc": 0.10442660218399094
+      },
+      "event": {
+        "n_seizures": 2,
+        "n_detected": 2,
+        "event_sensitivity": 1.0,
+        "false_alarms": 181,
+        "false_positive_decisions": 1845,
+        "interictal_hours": 18.72222222222222,
+        "fa_per_hour": 9.66765578635015,
+        "latency_mean_s": 6.5,
+        "latency_median_s": 6.5,
+        "per_seizure": [
+          {
+            "record": "chb01_21",
+            "onset": 327.0,
+            "offset": 420.0,
+            "detected": true,
+            "latency_s": 7.0
+          },
+          {
+            "record": "chb01_26",
+            "onset": 1862.0,
+            "offset": 1963.0,
+            "detected": true,
+            "latency_s": 6.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 33802,
+        "cnn_calls": 0,
+        "cnn_call_fraction": 0.0,
+        "cnn_macs": 0.0,
+        "snn_sops": 1572185344.0,
+        "total_ops_unweighted": 1572185344.0
+      },
+      "stream": {
+        "steps": 17337344,
+        "seconds": 67724.0,
+        "sop_total": 1572185344.0,
+        "input_event_density": 0.07343259857001293,
+        "hidden_rates": [
+          0.09511993825435638
+        ],
+        "output_rates": [
+          0.44361361861228943,
+          0.2370581030845642
+        ],
+        "input_events_total": 45832544.0
+      }
+    },
+    "hybrid_small": {
+      "window": {
+        "accuracy": 0.9883734690255015,
+        "balanced_accuracy": 0.9687338025644627,
+        "sensitivity": 0.9489795918367347,
+        "specificity": 0.9884880132921908,
+        "precision": 0.19334719334719336,
+        "f1": 0.3212435233160622,
+        "tp": 93,
+        "tn": 33316,
+        "fp": 388,
+        "fn": 5,
+        "auroc": 0.979050206600561,
+        "auprc": 0.19047561199857613
+      },
+      "event": {
+        "n_seizures": 2,
+        "n_detected": 2,
+        "event_sensitivity": 1.0,
+        "false_alarms": 42,
+        "false_positive_decisions": 388,
+        "interictal_hours": 18.72222222222222,
+        "fa_per_hour": 2.2433234421364987,
+        "latency_mean_s": 7.5,
+        "latency_median_s": 7.5,
+        "per_seizure": [
+          {
+            "record": "chb01_21",
+            "onset": 327.0,
+            "offset": 420.0,
+            "detected": true,
+            "latency_s": 7.0
+          },
+          {
+            "record": "chb01_26",
+            "onset": 1862.0,
+            "offset": 1963.0,
+            "detected": true,
+            "latency_s": 8.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 33802,
+        "cnn_calls": 9718,
+        "cnn_call_fraction": 0.2874977811963789,
+        "cnn_macs": 151578409728.0,
+        "snn_sops": 1572185344.0,
+        "total_ops_unweighted": 153150595072.0
+      },
+      "stream": {
+        "steps": 17337344,
+        "seconds": 67724.0,
+        "sop_total": 1572185344.0,
+        "input_event_density": 0.07343259857001293,
+        "hidden_rates": [
+          0.09511993825435638
+        ],
+        "output_rates": [
+          0.44361361861228943,
+          0.2370581030845642
+        ],
+        "input_events_total": 45832544.0
+      }
+    },
+    "extra": {
+      "hybrid_small_event_only_rule": {
+        "window": {
+          "accuracy": 0.991302289805337,
+          "balanced_accuracy": 0.6547957124933999,
+          "sensitivity": 0.3163265306122449,
+          "specificity": 0.9932648943745549,
+          "precision": 0.12015503875968993,
+          "f1": 0.17415730337078653,
+          "tp": 31,
+          "tn": 33477,
+          "fp": 227,
+          "fn": 67,
+          "auroc": 0.6543773039716718,
+          "auprc": 0.030240794604236954
+        },
+        "event": {
+          "n_seizures": 2,
+          "n_detected": 2,
+          "event_sensitivity": 1.0,
+          "false_alarms": 13,
+          "false_positive_decisions": 227,
+          "interictal_hours": 18.72222222222222,
+          "fa_per_hour": 0.6943620178041543,
+          "latency_mean_s": 22.5,
+          "latency_median_s": 22.5,
+          "per_seizure": [
+            {
+              "record": "chb01_21",
+              "onset": 327.0,
+              "offset": 420.0,
+              "detected": true,
+              "latency_s": 23.0
+            },
+            {
+              "record": "chb01_26",
+              "onset": 1862.0,
+              "offset": 1963.0,
+              "detected": true,
+              "latency_s": 22.0
+            }
+          ]
+        },
+        "cost": {
+          "decisions": 33802,
+          "cnn_calls": 261,
+          "cnn_call_fraction": 0.007721436601384533,
+          "cnn_macs": 4070998656.0,
+          "snn_sops": 1572185344.0,
+          "total_ops_unweighted": 5643184000.0
+        }
+      },
+      "hybrid_large_event_only_rule": {
+        "window": {
+          "accuracy": 0.9929589965090823,
+          "balanced_accuracy": 0.6810625033303138,
+          "sensitivity": 0.3673469387755102,
+          "specificity": 0.9947780678851175,
+          "precision": 0.16981132075471697,
+          "f1": 0.23225806451612901,
+          "tp": 36,
+          "tn": 33528,
+          "fp": 176,
+          "fn": 62,
+          "auroc": 0.6803531464805243,
+          "auprc": 0.039588580110427235
+        },
+        "event": {
+          "n_seizures": 2,
+          "n_detected": 2,
+          "event_sensitivity": 1.0,
+          "false_alarms": 10,
+          "false_positive_decisions": 176,
+          "interictal_hours": 18.72222222222222,
+          "fa_per_hour": 0.5341246290801187,
+          "latency_mean_s": 23.5,
+          "latency_median_s": 23.5,
+          "per_seizure": [
+            {
+              "record": "chb01_21",
+              "onset": 327.0,
+              "offset": 420.0,
+              "detected": true,
+              "latency_s": 25.0
+            },
+            {
+              "record": "chb01_26",
+              "onset": 1862.0,
+              "offset": 1963.0,
+              "detected": true,
+              "latency_s": 22.0
+            }
+          ]
+        },
+        "cost": {
+          "decisions": 33802,
+          "cnn_calls": 212,
+          "cnn_call_fraction": 0.00627181823560736,
+          "cnn_macs": 3306711552.0,
+          "snn_sops": 19926216704.0,
+          "total_ops_unweighted": 23232928256.0
+        }
+      }
+    },
+    "snn_large": {
+      "window": {
+        "accuracy": 0.9479912431217088,
+        "balanced_accuracy": 0.9484839805848758,
+        "sensitivity": 0.9489795918367347,
+        "specificity": 0.9479883693330169,
+        "precision": 0.05037919826652221,
+        "f1": 0.09567901234567901,
+        "tp": 93,
+        "tn": 31951,
+        "fp": 1753,
+        "fn": 5,
+        "auroc": 0.9861398392729985,
+        "auprc": 0.13898009533252073
+      },
+      "event": {
+        "n_seizures": 2,
+        "n_detected": 2,
+        "event_sensitivity": 1.0,
+        "false_alarms": 188,
+        "false_positive_decisions": 1753,
+        "interictal_hours": 18.72222222222222,
+        "fa_per_hour": 10.041543026706233,
+        "latency_mean_s": 6.5,
+        "latency_median_s": 6.5,
+        "per_seizure": [
+          {
+            "record": "chb01_21",
+            "onset": 327.0,
+            "offset": 420.0,
+            "detected": true,
+            "latency_s": 7.0
+          },
+          {
+            "record": "chb01_26",
+            "onset": 1862.0,
+            "offset": 1963.0,
+            "detected": true,
+            "latency_s": 6.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 33802,
+        "cnn_calls": 0,
+        "cnn_call_fraction": 0.0,
+        "cnn_macs": 0.0,
+        "snn_sops": 19926216704.0,
+        "total_ops_unweighted": 19926216704.0
+      },
+      "stream": {
+        "steps": 17337344,
+        "seconds": 67724.0,
+        "sop_total": 19926216704.0,
+        "input_event_density": 0.07343259857001293,
+        "hidden_rates": [
+          0.04848017543554306,
+          0.06502669304609299
+        ],
+        "output_rates": [
+          0.39464834332466125,
+          0.11122187972068787
+        ],
+        "input_events_total": 45832544.0
+      }
+    },
+    "hybrid_large": {
+      "window": {
+        "accuracy": 0.9885213892669072,
+        "balanced_accuracy": 0.9688079777365493,
+        "sensitivity": 0.9489795918367347,
+        "specificity": 0.9886363636363636,
+        "precision": 0.1953781512605042,
+        "f1": 0.3240418118466899,
+        "tp": 93,
+        "tn": 33321,
+        "fp": 383,
+        "fn": 5,
+        "auroc": 0.9823284464509754,
+        "auprc": 0.19096725528627795
+      },
+      "event": {
+        "n_seizures": 2,
+        "n_detected": 2,
+        "event_sensitivity": 1.0,
+        "false_alarms": 42,
+        "false_positive_decisions": 383,
+        "interictal_hours": 18.72222222222222,
+        "fa_per_hour": 2.2433234421364987,
+        "latency_mean_s": 7.5,
+        "latency_median_s": 7.5,
+        "per_seizure": [
+          {
+            "record": "chb01_21",
+            "onset": 327.0,
+            "offset": 420.0,
+            "detected": true,
+            "latency_s": 7.0
+          },
+          {
+            "record": "chb01_26",
+            "onset": 1862.0,
+            "offset": 1963.0,
+            "detected": true,
+            "latency_s": 8.0
+          }
+        ]
+      },
+      "cost": {
+        "decisions": 33802,
+        "cnn_calls": 3699,
+        "cnn_call_fraction": 0.10943139459203598,
+        "cnn_macs": 57695877504.0,
+        "snn_sops": 19926216704.0,
+        "total_ops_unweighted": 77622094208.0
+      },
+      "stream": {
+        "steps": 17337344,
+        "seconds": 67724.0,
+        "sop_total": 19926216704.0,
+        "input_event_density": 0.07343259857001293,
+        "hidden_rates": [
+          0.04848017543554306,
+          0.06502669304609299
+        ],
+        "output_rates": [
+          0.39464834332466125,
+          0.11122187972068787
+        ],
+        "input_events_total": 45832544.0
+      }
+    }
+  },
+  "models": {
+    "cnn": {
+      "params": 18786,
+      "macs_per_call": 15597696
+    },
+    "snn_small": {
+      "params": 1250,
+      "neurons": 34,
+      "synapses": 1216,
+      "layer_sizes": [
+        36,
+        32,
+        2
+      ]
+    },
+    "snn_large": {
+      "params": 21506,
+      "neurons": 258,
+      "synapses": 21248,
+      "layer_sizes": [
+        36,
+        128,
+        128,
+        2
+      ]
+    }
+  }
+}

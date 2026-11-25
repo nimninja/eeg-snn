@@ -1,0 +1,5 @@
+{
+  "best_epoch": 20,
+  "best_metric": -0.017741115763783455,
+  "select_metric": "loss"
+}

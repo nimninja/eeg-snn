@@ -1,0 +1,14 @@
+{
+  "small": {
+    "n": 40,
+    "pearson_r": 0.9998709168290929,
+    "mean_abs_diff": 0.001972832398552968,
+    "decision_agreement_at_0.5": 0.975
+  },
+  "large": {
+    "n": 40,
+    "pearson_r": 0.9999780596864819,
+    "mean_abs_diff": 0.0011092064842541994,
+    "decision_agreement_at_0.5": 1.0
+  }
+}

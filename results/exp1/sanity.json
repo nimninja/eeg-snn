@@ -1,0 +1,71 @@
+{
+  "normalisation_fit_on": [
+    "chb01_01",
+    "chb01_02",
+    "chb01_03",
+    "chb01_04",
+    "chb01_05",
+    "chb01_06",
+    "chb01_07",
+    "chb01_08",
+    "chb01_09",
+    "chb01_10",
+    "chb01_11",
+    "chb01_12",
+    "chb01_13",
+    "chb01_14",
+    "chb01_15",
+    "chb01_16",
+    "chb01_17"
+  ],
+  "channel_std_uV": [
+    58.62,
+    32.44,
+    28.46,
+    26.44,
+    59.1,
+    34.0,
+    26.6,
+    33.45,
+    50.61,
+    34.74,
+    26.46,
+    40.07,
+    49.72,
+    36.15,
+    34.24,
+    41.47,
+    38.85,
+    37.5
+  ],
+  "train": {
+    "recordings": 17,
+    "seizures": 4,
+    "windows": 30549,
+    "ictal_windows": 82,
+    "ictal_pct": 0.268,
+    "hours": 16.97
+  },
+  "val": {
+    "recordings": 3,
+    "seizures": 1,
+    "windows": 4922,
+    "ictal_windows": 46,
+    "ictal_pct": 0.935,
+    "hours": 2.73
+  },
+  "test": {
+    "recordings": 20,
+    "seizures": 2,
+    "windows": 33802,
+    "ictal_windows": 98,
+    "ictal_pct": 0.29,
+    "hours": 18.78
+  },
+  "delta_event_density": {
+    "small_ictal_events_per_sample_per_channel": 0.3162,
+    "small_interictal_events_per_sample_per_channel": 0.124,
+    "large_ictal_events_per_sample_per_channel": 0.3162,
+    "large_interictal_events_per_sample_per_channel": 0.124
+  }
+}
