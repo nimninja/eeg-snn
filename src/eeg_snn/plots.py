@@ -258,8 +258,8 @@ def fig_roc_pr(c: Ctx) -> None:
 # --------------------------------------------------------------------------- 6. confusion matrices
 def fig_confusion(c: Ctx) -> None:
     sys_ = c.systems()
-    fig, axs = plt.subplots(1, len(sys_), figsize=(2.9 * len(sys_), 3.2), squeeze=False)
-    for ax, s in zip(axs[0], sys_):
+    fig, axs = plt.subplots(1, len(sys_), figsize=(3.1 * len(sys_), 3.4), squeeze=False, constrained_layout=True)
+    for k, (ax, s) in enumerate(zip(axs[0], sys_)):
         w = c.res["test"][s]["window"]
         m = np.array([[w["tn"], w["fp"]], [w["fn"], w["tp"]]], float)
         norm = m / m.sum(axis=1, keepdims=True)
@@ -270,10 +270,13 @@ def fig_confusion(c: Ctx) -> None:
         ax.set_xticks([0, 1], ["non-ictal", "ictal"])
         ax.set_yticks([0, 1], ["non-ictal", "ictal"])
         ax.set_xlabel("Predicted")
-        ax.set_ylabel("True")
+        if k == 0:
+            ax.set_ylabel("True")
+        else:
+            ax.set_yticks([0, 1], ["", ""])
         ax.set_title(c.label(s), fontsize=8.5)
         ax.grid(False)
-    fig.suptitle("Window-level confusion matrices, test recordings (row-normalised)", y=1.02)
+    fig.suptitle("Window-level confusion matrices, test recordings (row-normalised)")
     c.save(fig, "fig06_confusion_matrices")
 
 

@@ -362,3 +362,47 @@ Total ops, unweighted MAC+SOP  5.27e+11            1.57e+09           1.53e+11  
 2026-11-25 12:20:02,595 | INFO    | figure fig12_system_timeline_large_chb01_26
 2026-11-25 12:20:02,939 | INFO    | figure fig12_system_timeline_large_chb01_26_zoom
 2026-11-25 12:20:02,940 | INFO    | done
+2026-11-25 13:14:42,121 | INFO    | === stage: plots ===
+2026-11-25 13:14:42,754 | INFO    | figure fig01_raw_eeg_with_seizure
+2026-11-25 13:14:43,022 | INFO    | figure fig02_eeg_to_spike_encoding
+2026-11-25 13:14:43,469 | INFO    | figure fig03_snn_raster_small
+2026-11-25 13:14:44,220 | INFO    | figure fig03_snn_raster_large
+2026-11-25 13:14:44,955 | INFO    | figure fig04_training_curves
+2026-11-25 13:14:45,272 | INFO    | figure fig05_roc_and_pr_curves
+2026-11-25 13:14:45,722 | INFO    | figure fig06_confusion_matrices
+2026-11-25 13:14:45,885 | INFO    | figure fig07_threshold_vs_event_sensitivity
+2026-11-25 13:14:46,077 | INFO    | figure fig08_threshold_vs_cnn_activation
+2026-11-25 13:14:46,286 | INFO    | figure fig09_sensitivity_vs_computation_tradeoff
+2026-11-25 13:14:46,424 | INFO    | figure fig10_cnn_inference_counts
+2026-11-25 13:14:46,730 | INFO    | figure fig11_operation_count_comparison
+2026-11-25 13:14:47,056 | INFO    | figure fig12_system_timeline_small_chb01_21
+2026-11-25 13:14:47,335 | INFO    | figure fig12_system_timeline_small_chb01_21_zoom
+2026-11-25 13:14:47,615 | INFO    | figure fig12_system_timeline_large_chb01_21
+2026-11-25 13:14:47,935 | INFO    | figure fig12_system_timeline_large_chb01_21_zoom
+2026-11-25 13:14:48,252 | INFO    | figure fig12_system_timeline_small_chb01_26
+2026-11-25 13:14:48,583 | INFO    | figure fig12_system_timeline_small_chb01_26_zoom
+2026-11-25 13:14:48,881 | INFO    | figure fig12_system_timeline_large_chb01_26
+2026-11-25 13:14:49,212 | INFO    | figure fig12_system_timeline_large_chb01_26_zoom
+2026-11-25 13:14:49,213 | INFO    | done
+2026-11-25 13:14:54,600 | INFO    | === stage: plots ===
+2026-11-25 13:14:55,176 | INFO    | figure fig01_raw_eeg_with_seizure
+2026-11-25 13:14:55,430 | INFO    | figure fig02_eeg_to_spike_encoding
+2026-11-25 13:14:55,867 | INFO    | figure fig03_snn_raster_small
+2026-11-25 13:14:56,612 | INFO    | figure fig03_snn_raster_large
+2026-11-25 13:14:57,339 | INFO    | figure fig04_training_curves
+2026-11-25 13:14:57,653 | INFO    | figure fig05_roc_and_pr_curves
+2026-11-25 13:14:58,063 | INFO    | figure fig06_confusion_matrices
+2026-11-25 13:14:58,223 | INFO    | figure fig07_threshold_vs_event_sensitivity
+2026-11-25 13:14:58,414 | INFO    | figure fig08_threshold_vs_cnn_activation
+2026-11-25 13:14:58,619 | INFO    | figure fig09_sensitivity_vs_computation_tradeoff
+2026-11-25 13:14:58,756 | INFO    | figure fig10_cnn_inference_counts
+2026-11-25 13:14:59,066 | INFO    | figure fig11_operation_count_comparison
+2026-11-25 13:14:59,383 | INFO    | figure fig12_system_timeline_small_chb01_21
+2026-11-25 13:14:59,661 | INFO    | figure fig12_system_timeline_small_chb01_21_zoom
+2026-11-25 13:14:59,940 | INFO    | figure fig12_system_timeline_large_chb01_21
+2026-11-25 13:15:00,260 | INFO    | figure fig12_system_timeline_large_chb01_21_zoom
+2026-11-25 13:15:00,570 | INFO    | figure fig12_system_timeline_small_chb01_26
+2026-11-25 13:15:00,899 | INFO    | figure fig12_system_timeline_small_chb01_26_zoom
+2026-11-25 13:15:01,200 | INFO    | figure fig12_system_timeline_large_chb01_26
+2026-11-25 13:15:01,526 | INFO    | figure fig12_system_timeline_large_chb01_26_zoom
+2026-11-25 13:15:01,527 | INFO    | done
