@@ -1,0 +1,4 @@
+file,seizures,reason
+chb12/chb12_27.edf,6,channels referenced to CS2; none of the 18 bipolar channels present
+chb12/chb12_28.edf,1,single-electrode channel names; none of the 18 bipolar channels present
+chb12/chb12_29.edf,6,single-electrode channel names; none of the 18 bipolar channels present
